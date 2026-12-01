@@ -2,7 +2,7 @@
 
 Un entraîneur à répétition espacée pour les entretiens techniques (data / AI engineering). On s'exerce en SQL et en Python, on révise des mémocards, et l'app planifie ce qu'il faut revoir et quand.
 
-![Capture d'écran de interview-srs](docs/screenshot.png)
+![Capture d'écran de interview-srs](docs/screenshot.jpg)
 
 **Application en ligne :** [mysqlapp.streamlit.app](https://mysqlapp.streamlit.app/)
 *(L'app est privée : l'accès est possible sur demande.)*
@@ -91,8 +91,3 @@ uv run pytest
 
 - Les énoncés des exercices sont en français ; le code, les identifiants et les commits sont en anglais.
 - Le code utilisateur est isolé dans un processus séparé, ce qui protège l'app des boucles infinies et des plantages, mais ce n'est pas un bac à sable durci. C'est pourquoi l'app reste privée.
-
-## Auteur
-
-Antoine, data engineer orienté IA (EFREI).
-[GitHub](https://github.com/antl78)
